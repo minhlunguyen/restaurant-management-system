@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Invoice</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=595, initial-scale=1">
+  <style>
+    @font-face {
+      font-family: 'Noto Sans';
+      font-style: normal;
+      font-weight: 500;
+      font-display: swap;
+      src: url(https://fonts.gstatic.com/s/notosans/v36/o-0IIpQlx3QUlC5A4PNb4j5Ba_2c7A.woff2) format('woff2');
+    }
+
+    body {
+      -webkit-print-color-adjust: exact;
+      margin: 0;
+      background-color: white;
+    }
+
+    @page {
+      size: A4;
+      margin: 0;
+    }
+
+    @media print {
+      tbody {
+        page-break-inside: avoid;
+      }
+
+      thead {
+        display: table-header-group;
+        margin-top: 100px;
+      }
+    }
+
+    .a4-container {
+      background-color: white;
+      padding: 40px 40px 28px 40px;
+      position: relative;
+      width: 515px;
+      height: 774px;
+      font-family: 'Noto Sans', sans-serif;
+      font-size: 12px;
+      color: #000000;
+    }
+    hr{
+      height: 2px;
+      border-width: 0;
+      color: black;
+      background-color: black;
+    }
+    table {
+      width: 100%;
+    }
+
+    #table2 td {
+      padding-bottom: 3px;
+      border-bottom: 1px solid #ededed;
+    }
+
+    #table3 td {
+      padding-bottom: 6px;
+    }
+
+    #table5 tr:nth-child(even), #table6 tr:nth-child(even) {
+      background: #F2F2F2;
+    }
+    #table5,#table6 {
+      margin-top: 15px;
+      border: solid 1px #f2f2f2;
+      border-collapse: collapse;
+    }
+
+    #table5 td,#table6 td {
+      border: solid 1px #f2f2f2;
+      border-collapse: collapse;
+      line-height: 27.5px;
+      padding: 0px 8px;
+      text-align: right;
+      font-size: 11px;
+    }
+
+    #table5 th,#table6 th {
+      text-align: center;
+      border: solid 1px #dcd8d8;
+      border-collapse: collapse;
+      line-height: 27.5px;
+      padding: 0px 8px;
+      background-color: #f2f2f2;
+    }
+
+    .banner {
+      width: 300px;
+      height: 30px;
+    }
+
+    .banner-right {
+      width: 278px;
+    }
+
+    .inline {
+      display: inline-block;
+    }
+
+    .text-background {
+      background: white;
+      width: 30%;
+      padding-left: 30px;
+      float: right;
+    }
+
+    .w-100 {
+      width: 100%;
+    }
+
+    .text-info {
+      background: white;
+      width: 40%;
+      float: right;
+    }
+
+    .text-info p {
+      margin: 5px 0px;
+    }
+
+    .background {
+      height: 37px;
+      margin-bottom: 10px;
+      background: black;
+    }
+
+    .title {
+      display: block;
+      font-size: 32px;
+    }
+
+    .hr {
+      margin-left: 0px;
+      width: 55%;
+    }
+
+    .small-title {
+      font-size: 24px;
+      display: block;
+      margin-top: 5px;
+    }
+
+    .fo-22 {
+      font-size: 22px;
+    }
+    .fo-20 {
+      font-size: 20px;
+    }
+    .text-float-right {
+      float: right;
+      margin-top: 5px;
+    }
+
+    .border-bottom {
+      border-bottom: 1px solid #000;
+    }
+    .border-top {
+      border-top: 2px solid #000;
+    }
+
+    .border-tr {
+      border: solid 2px black;
+    }
+
+    .bottom-info {
+      line-height: 1.5;
+    }
+    .d-none{
+      opacity:0;
+      border: none
+    }
+
+  </style>
+</head>
+
+<body>
+<div class="a4-container">
+  <div class="background">
+    <div class="inline banner">
+    </div>
+    <div class="inline text-background">
+      <span>Invoice Date:</span>
+      <hr>
+      <span>Invoice Number:</span>
+    </div>
+  </div>
+  <div>
+    <span class="title"><b>INVOICE</b></span>
+    <hr class="hr">
+  </div>
+  <div>
+    <div class="small-title">
+      <span class="fo-20">{{company?.companyName}}</span> Co., Ltd.
+    </div>
+    <span class="small-title fo-20">Attention: {{company?.billManager}}</span>
+    <hr class="hr">
+  </div>
+  <div class="inline w-100">
+    <div class="inline banner-right">
+      <span class="text-float-right">Please find the invoice details below.</span>
+    </div>
+    <div class="inline text-info">
+      <p>Restaurant Management System</p>
+      <p>Address: Your Company Address</p>
+      <p>City, State, Country</p>
+      <p>TEL: +1-xxx-xxx-xxxx</p>
+    </div>
+  </div>
+  <div>
+    <div class="inline banner-right border-bottom">
+      <span class="text-float-left">Total Amount Due</span>
+      <span class="text-float-right">{{objectTotalFee.totalFeeIncludingTax}} (Tax Included)</span>
+    </div>
+  </div>
+  <table id="table5" cellspacing="0" cellpadding="0">
+    <tr class="border-tr">
+      <th style="width:100px;">Item Description</th>
+      <th style="width: 76px;">Quantity</th>
+      <th style="width: 76px;">Unit Price</th>
+      <th style="width: 76px;">Amount</th>
+    </tr>
+    <tr>
+      <td>Restaurant Services</td>
+      <td>1</td>
+      <td>{{sumUsageAmount}}</td>
+      <td>{{sumUsageAmount}}</td>
+    </tr>
+    <tr>
+      <td> <div style="height:20px"/></td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td> <div style="height:20px"/></td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr class="border-top">
+      <td class="d-none"></td>
+      <td class="d-none"></td>
+      <td>Subtotal</td>
+      <td>{{objectTotalFee.totalFee}}</td>
+    </tr>
+    <tr>
+      <td class="d-none"></td>
+      <td class="d-none"></td>
+      <td>Tax 10%</td>
+      <td>{{objectTotalFee.vatFee}}</td>
+    </tr>
+    <tr>
+      <td class="d-none"></td>
+      <td class="d-none"></td>
+      <td>Total Amount</td>
+      <td>{{objectTotalFee.totalFeeIncludingTax}}</td>
+    </tr>
+  </table>
+  <hr>
+  <p class="">
+    Service Usage Details
+  </p>
+  <table id="table6" cellspacing="0" cellpadding="0">
+    <tr class="border-tr">
+      <th>Usage Date</th>
+      <th>Customer</th>
+      <th>Restaurant</th>
+      <th>Amount</th>
+      <th>Tax Rate</th>
+      <th>Total with Tax</th>
+    </tr>
+    {{{reservationList}}}
+  </table>
+  <p class="text-bottom">
+    Notes
+  </p>
+  <p class="text-bottom">
+    Thank you for your business.
+  </p>
+  <p class="text-bottom">
+    We appreciate your continued support.
+  </p>
+  <hr>
+  <div class="bottom-info">
+    Payment Information: Bank Name - Branch Name (Account Type) Account Number<br>
+    Bank transfer fees will be charged to your company.<br>
+    Payment Due Date:
+  </div>
+</div>
+</body>
+
+</html>

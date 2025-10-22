@@ -1,0 +1,93 @@
+{
+  "login": {
+    "email.required": "Email là bắt buộc.",
+    "password.required": "Mật khẩu là bắt buộc"
+  },
+  "uploadImage": {
+    "mimeType.enum": "mimeType chỉ hỗ trợ image/jpeg hoặc image/png.",
+    "type.enum": "type chỉ hỗ trợ CHEF, SPACE hoặc ORDER."
+  },
+  "uploadVideo": {
+    "mimeType.enum": "mimeType chỉ hỗ trợ video/mp4.",
+    "type.enum": "type chỉ hỗ trợ mp4."
+  },
+  "employeeCreate": {
+    "role.required": "Vai trò là bắt buộc.",
+    "email.required": "Email là bắt buộc.",
+    "email.email": "Email phải có định dạng đúng.",
+    "password.required": "Mật khẩu là bắt buộc.",
+    "password.regex": "Mật khẩu phải có ít nhất 8 ký tự, bao gồm ít nhất 1 chữ cái thường, 1 chữ cái hoa và 1 số.",
+    "password.minLength": "Mật khẩu phải có ít nhất 8 ký tự.",
+    "password_confirmation.confirmed": "Xác nhận mật khẩu không khớp.",
+    "lastName.required": "Họ là bắt buộc.",
+    "lastName.maxLength": "Họ phải có tối đa 10 ký tự.",
+    "firstName.required": "Tên là bắt buộc.",
+    "firstName.maxLength": "Tên phải có tối đa 10 ký tự.",
+    "employeeId.required": "Mã nhân viên là bắt buộc.",
+    "employeeId.number": "Mã nhân viên không hợp lệ.",
+    "employeeId.unsigned": "Mã nhân viên không được là số âm.",
+    "gender.required": "Giới tính là bắt buộc.",
+    "gender.number": "Giới tính không hợp lệ.",
+    "gender.in": "Giới tính không hợp lệ.",
+    "dayOfBirth.date": "Định dạng ngày sinh không đúng.",
+    "dayOfBirth.date.format": "Định dạng ngày sinh phải là YYYY-MM-DD.",
+    "phone.required": "Số điện thoại là bắt buộc.",
+    "phone.regex": "Định dạng số điện thoại không đúng.",
+    "employeeStatus.required": "Loại nhân viên là bắt buộc.",
+    "employeeStatus.in": "Loại nhân viên không hợp lệ.",
+    "location.required": "Địa điểm làm việc là bắt buộc.",
+    "location.maxLength": "Địa điểm làm việc phải có tối đa 10 ký tự.",
+    "validateNumber": "Giá trị phải là số.",
+    "validateMinLength": "Độ dài tối thiểu phải có ít nhất {minLength} ký tự.",
+    "validateMaxLength": "Độ dài tối đa phải có tối đa {maxLength} ký tự.",
+    "validateInvalid": "Giá trị không hợp lệ.",
+    "textLine": "dòng"
+  },
+  "companyPayload": {
+    "companyName.required": "Tên công ty là bắt buộc.",
+    "companyHp.required": "Trang web công ty là bắt buộc.",
+    "presidentName.required": "Tên giám đốc là bắt buộc.",
+    "companyOperator.required": "Người quản lý công ty là bắt buộc.",
+    "companyOperatorEmail.required": "Email người quản lý là bắt buộc.",
+    "companyHp.regex": "Định dạng trang web công ty không đúng.",
+    "companyOperatorEmail.regex": "Định dạng email người quản lý không đúng.",
+    "billManager.required": "Người quản lý hóa đơn là bắt buộc.",
+    "memo.required": "Ghi chú là bắt buộc.",
+    "numberOfEmployees.required": "Số lượng nhân viên là bắt buộc.",
+    "industry.required": "Ngành nghề là bắt buộc.",
+    "headOffice.required": "Địa chỉ trụ sở chính là bắt buộc.",
+    "beginDate.date": "Ngày bắt đầu không hợp lệ.",
+    "endDate.date": "Ngày kết thúc không hợp lệ.",
+    "beginDate.date.format": "Định dạng ngày bắt đầu phải là YYYY-MM-DD.",
+    "endDate.date.format": "Định dạng ngày kết thúc phải là YYYY-MM-DD.",
+    "systemUsageFees.number": "Phí sử dụng hệ thống không hợp lệ.",
+    "systemUsageFees.required": "Phí sử dụng hệ thống là bắt buộc.",
+    "systemUsageFees.above": "Phí sử dụng hệ thống phải lớn hơn 0.",
+    "outsourcingCosts.number": "Chi phí thuê ngoài không hợp lệ.",
+    "outsourcingCosts.required": "Chi phí thuê ngoài là bắt buộc.",
+    "outsourcingCosts.above": "Chi phí thuê ngoài phải lớn hơn 0."
+  },
+  "menuPayload": {
+    "courseName.required": "Tên món ăn là bắt buộc.",
+    "openBar.required": "Uống thoải mái là bắt buộc.",
+    "coursePrice.required": "Giá món ăn là bắt buộc.",
+    "courseDetail.required": "Chi tiết món ăn là bắt buộc.",
+    "courseImage.required": "Hình ảnh món ăn là bắt buộc.",
+    "menuName.required": "Tên menu là bắt buộc.",
+    "menuPrice.required": "Giá menu là bắt buộc.",
+    "category.required": "Danh mục đồ uống là bắt buộc.",
+    "drinkName.required": "Tên đồ uống là bắt buộc.",
+    "drinkPrice.required": "Giá đồ uống là bắt buộc.",
+    "restaurantId.required": "ID nhà hàng là bắt buộc."
+  },
+  "pagination": {
+    "page.number": "Số trang không hợp lệ.",
+    "limit.number": "Số lượng giới hạn không hợp lệ."
+  },
+  "employeeList": {
+    "beginCreatedAt.date": "Ngày bắt đầu tạo không hợp lệ.",
+    "endCreatedAt.date": "Ngày kết thúc tạo không hợp lệ.",
+    "beginCreatedAt.date.format": "Định dạng ngày bắt đầu tạo phải là YYYY-MM-DD.",
+    "endCreatedAt.date.format": "Định dạng ngày kết thúc tạo phải là YYYY-MM-DD."
+  }
+}

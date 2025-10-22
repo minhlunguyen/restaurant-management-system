@@ -1,0 +1,14 @@
+version: '3.1'
+services:
+  chef-server:
+    container_name: chef-server
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - '3333:5000'
+    volumes:
+      - .:/app/
+    environment:
+      - HOST=0.0.0.0
+    entrypoint: [ 'npm', 'run', 'dev' ]

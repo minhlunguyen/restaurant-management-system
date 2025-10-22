@@ -1,0 +1,42 @@
+{
+  "extends": "./node_modules/adonis-preset-ts/tsconfig",
+  "include": [
+    "**/*"
+  ],
+  "exclude": [
+    "node_modules",
+    "build",
+    "c2c"
+  ],
+  "compilerOptions": {
+    "experimentalDecorators": true,
+    "outDir": "build",
+    "rootDir": "./",
+    "sourceMap": true,
+    "paths": {
+      "App/*": [
+        "./app/*"
+      ],
+      "Config/*": [
+        "./config/*"
+      ],
+      "Contracts/*": [
+        "./contracts/*"
+      ],
+      "Database/*": [
+        "./database/*"
+      ]
+    },
+    "types": [
+      "@adonisjs/core",
+      "@adonisjs/repl",
+      "@adonisjs/session",
+      "@adonisjs/shield",
+      "@adonisjs/mail",
+      "@adonisjs/view",
+      "@adonisjs/drive-s3",
+      "@adonisjs/i18n",
+      "adonis5-scheduler"
+    ]
+  }
+}

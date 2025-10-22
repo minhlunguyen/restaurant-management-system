@@ -1,0 +1,103 @@
+{
+  "login": {
+    "email.required": "email is required",
+    "password.required": "password is required"
+  },
+  "refreshToken": {
+    "refreshToken.required": "The refresh token field is required.",
+    "refreshToken.minLength": "Invalid characters length.",
+    "refreshToken.maxLength": "Invalid characters length.",
+    "deviceId.required": "The deviceId field is required."
+  },
+  "forgetPasswordCheck": {
+    "email.required": "The email field is required.",
+    "email.email": "The email must be a valid email address.",
+    "token.required": "The token field is required."
+  },
+  "verifyEmail": {
+    "email.required": "The email field is required.",
+    "email.email": "The email must be a valid email address.",
+    "verifyToken.required": "The verify token field is required.",
+    "verifyToken.minLength": "Invalid characters length.",
+    "verifyToken.maxLength": "Invalid characters length.",
+    "password.required": "The password field is required.",
+    "password.regex": "Password at least 8 characters, at least 1 normal character, at least 1 number.",
+    "password.minLength": "The password must be at least 8 characters.",
+    "password_confirmation.confirmed": "The password confirmation does not match."
+  },
+  "menuPayload": {
+    "courseName.required": "The course name field is required.",
+    "openBar.required": "The open bar field is required.",
+    "coursePrice.required": "The course price field is required.",
+    "courseDetail.required": "The course detail field is required.",
+    "courseImage.required": "The course image field is required.",
+    "menuName.required": "The menu name field is required.",
+    "menuPrice.required": "The menu price field is required.",
+    "category.required": "The category field is required.",
+    "drinkName.required": "The drink name field is required.",
+    "drinkPrice.required": "The drink price field is required.",
+    "restaurantId.required": "The restaurant id is required."
+  },
+  "pagination": {
+    "page.number": "The page number is invalid.",
+    "limit.number": "The limit number is invalid."
+  },
+  "reservationPayload": {
+    "restaurantId.required": "The restaurant id is required.",
+    "companyId.required": "The company id is required.",
+    "reservationDate.required": "The reservation date field is required.",
+    "employeeName.required": "The employee name field is required.",
+    "visitingDate.required": "The visiting date field is required.",
+    "visitingTime.required": "The visiting time field is required.",
+    "numberOfVisitors.required": "The number of visitors field is required.",
+    "seatType.required": "The seat type field is required.",
+    "menu.required": "The menu field is required.",
+    "orderStatus.required": "The order status field is required.",
+    "purpose.required": "The purpose name field is required.",
+    "paymentMethod.required": "The payment method field is required.",
+    "purposeMeal.required": "The purpose meal field is required.",
+    "ownParticipants.required": "The own participants field is required.",
+    "nameOtherCompany.required": "The name other company field is required.",
+    "otherParticipants.required": "The other participants field is required.",
+    "usageAmount.required": "The usage amount field is required."
+  },
+  "updateProfile": {
+    "firstName.maxLength": "The first name must not be greater than 10 characters.",
+    "lastName.maxLength": "The last name must not be greater than 10 characters.",
+    "gender.number": "The gender must be a number.",
+    "dayOfBirth.date": "The day of birth is not a valid date.",
+    "location.maxLength": "The location must not be greater than 10 characters."
+  },
+  "createFavourite": {
+    "restaurantId.required": "The restaurant id is required."
+  },
+  "searchRestaurant": {
+    "date.date": "The visiting date at is invalid.",
+    "date.date.format": "The visiting date at does not match the format YYYY-MM-DD.",
+    "date.afterOrEqual": "The visiting date at is invalid.",
+    "time.date": "The visiting time at is invalid.",
+    "time.date.format": "The visiting time at does not match the format HH:mm.",
+    "numberOfPeople.number": "The numberOfPeople must be number.",
+    "limit.number": "The limit number must be a number.",
+    "page.number": "The page number must be a number.",
+    "purpose.array": "The purpose must be an array.",
+    "purpose.*.required": "The purpose item is required.",
+    "area.array": "The area must be an array.",
+    "area.*.required": "The area item is required."
+  },
+  "searchVacantSeat": {
+    "restaurantId.required": "The restaurant id is required.",
+    "date.date": "The visiting date at is invalid.",
+    "date.date.format": "The visiting date at does not match the format YYYY-MM-DD.",
+    "date.afterOrEqual": "The visiting date at is invalid.",
+    "time.date": "The visiting time at is invalid.",
+    "time.date.format": "The visiting time at does not match the format HH:mm.",
+    "numberOfPeople.number": "The numberOfPeople must be number."
+  },
+  "bookingTimeAvailable": {
+    "date.date": "The visiting date at is invalid.",
+    "date.date.format": "The visiting date at does not match the format YYYY-MM-DD.",
+    "date.afterOrEqual": "The visiting date at is invalid.",
+    "date.required": "The visiting date is not empty."
+  }
+}

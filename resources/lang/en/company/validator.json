@@ -1,0 +1,88 @@
+{
+  "login": {
+    "email.required": "email is required",
+    "password.required": "password is required"
+  },
+  "uploadImage": {
+    "mimeType.enum": "mimeType is only support image/jpeg or image/png",
+    "type.enum": "type is only support CHEF or SPACE OR ORDER"
+  },
+  "employeeCreate": {
+    "email.required": "The email field is required.",
+    "email.email": "The email must be a valid email address.",
+    "password.required": "The password field is required.",
+    "password.regex": "Password at least 8 characters, at least 1 normal character, at least 1 number.",
+    "password.minLength": "The password must be at least 8 characters.",
+    "password_confirmation.confirmed": "The password confirmation does not match.",
+    "lastName.required": "The last name field is required.",
+    "lastName.maxLength": "The last name must not be greater than 10 characters.",
+    "firstName.required": "The first name field is required.",
+    "firstName.maxLength": "The first name must not be greater than 10 characters.",
+    "employeeId.required": "The employee id field is required.",
+    "employeeId.number": "The employee id is invalid.",
+    "employeeId.unsigned": "The employee id do not allow negative number.",
+    "gender.required": "The gender field is required.",
+    "gender.number": "The gender is invalid.",
+    "gender.in": "The gender is invalid.",
+    "dayOfBirth.date": "The day of birth is not a valid date.",
+    "dayOfBirth.date.format": "The day of birth at does not match the format YYYY-MM-DD.",
+    "phone.required": "The phone number field is required.",
+    "phone.regex": "Incorrect phone number format.",
+    "employeeStatus.required": "The employee status field is required.",
+    "employeeStatus.in":  "The employee status is invalid.",
+    "location.required": "The location field is required.",
+    "location.maxLength": "The location must not be greater than 10 characters.",
+    "validateNumber": "Value is not a number.",
+    "validateMinLength": "The lenth must be at least {minLength} characters.",
+    "validateMaxLength": "The length must not be greater than {maxLength} characters.",
+    "validateInvalid": "The value is invalid.",
+    "textLine": "Line"
+  },
+  "companyPayload": {
+    "companyName.required": "The company name field is required.",
+    "companyHp.required": "The company hp field is required.",
+    "presidentName.required": "The president name field is required.",
+    "companyOperator.required": "The company operator field is required.",
+    "companyOperatorEmail.required": "The area field is required.",
+    "companyHp.regex": "The company hp format is invalid.",
+    "companyOperatorEmail.regex": "The company operator email format is invalid.",
+    "billManager.required": "The bill manager field is required.",
+    "memo.required": "The memo field is required.",
+    "numberOfEmployees.required": "The number of employees field is required.",
+    "industry.required": "The industry field is required.",
+    "headOffice.required": "The head office is required.",
+    "beginDate.date": "The begin created at is invalid.",
+    "endDate.date": "The begin created at is invalid.",
+    "beginDate.date.format": "The begin created at does not match the format YYYY-MM-DD.",
+    "endDate.date.format": "The end created at does not match the format YYYY-MM-DD.",
+    "systemUsageFees.number": "The system usage fees is invalid.",
+    "systemUsageFees.required": "The system usage fees is required.",
+    "systemUsageFees.above": "The system usage fees must greater than 0.",
+    "outsourcingCosts.number": "The outsourcing costs is invalid.",
+    "outsourcingCosts.required": "The outsourcing costs is required.",
+    "outsourcingCosts.above": "The outsourcing costs must greater than 0."
+  },
+  "menuPayload": {
+    "courseName.required": "The course name field is required.",
+    "openBar.required": "The open bar field is required.",
+    "coursePrice.required": "The course price field is required.",
+    "courseDetail.required": "The course detail field is required.",
+    "courseImage.required": "The course image field is required.",
+    "menuName.required": "The menu name field is required.",
+    "menuPrice.required": "The menu price field is required.",
+    "category.required": "The category field is required.",
+    "drinkName.required": "The drink name field is required.",
+    "drinkPrice.required": "The drink price field is required.",
+    "restaurantId.required": "The restaurant id is required."
+  },
+  "pagination": {
+    "page.number": "The page number is invalid.",
+    "limit.number": "The limit number is invalid."
+  },
+  "employeeList": {
+    "beginCreatedAt.date": "The begin created at is invalid.",
+    "endCreatedAt.date": "The begin created at is invalid.",
+    "beginCreatedAt.date.format": "The begin created at does not match the format YYYY-MM-DD.",
+    "endCreatedAt.date.format": "The end created at does not match the format YYYY-MM-DD."
+  }
+}

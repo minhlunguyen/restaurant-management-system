@@ -1,0 +1,103 @@
+{
+  "login": {
+    "email.required": "Email là bắt buộc.",
+    "password.required": "Mật khẩu là bắt buộc"
+  },
+  "refreshToken": {
+    "refreshToken.required": "Trường refreshToken là bắt buộc.",
+    "refreshToken.minLength": "Độ dài tối thiểu của chuỗi không hợp lệ.",
+    "refreshToken.maxLength": "Độ dài tối đa của chuỗi không hợp lệ.",
+    "deviceId.required": "Trường deviceId là bắt buộc."
+  },
+  "forgetPasswordCheck": {
+    "email.required": "Email là bắt buộc.",
+    "email.email": "Email phải có định dạng đúng.",
+    "token.required": "Trường Token là bắt buộc."
+  },
+  "verifyEmail": {
+    "email.required": "Email là bắt buộc.",
+    "email.email": "Email phải có định dạng đúng.",
+    "verifyToken.required": "Trường verifyToken là bắt buộc.",
+    "verifyToken.minLength": "Độ dài tối thiểu của chuỗi không hợp lệ.",
+    "verifyToken.maxLength": "Độ dài tối đa của chuỗi không hợp lệ.",
+    "password.required": "Mật khẩu là bắt buộc.",
+    "password.regex": "Mật khẩu phải có ít nhất 8 ký tự, bao gồm ít nhất 1 chữ cái thường, 1 chữ cái hoa và 1 số.",
+    "password.minLength": "Mật khẩu phải có ít nhất 8 ký tự.",
+    "password_confirmation.confirmed": "Xác nhận mật khẩu không khớp."
+  },
+  "menuPayload": {
+    "courseName.required": "Tên món ăn là bắt buộc.",
+    "openBar.required": "Uống thoải mái là bắt buộc.",
+    "coursePrice.required": "Giá món ăn là bắt buộc.",
+    "courseDetail.required": "Chi tiết món ăn là bắt buộc.",
+    "courseImage.required": "Hình ảnh món ăn là bắt buộc.",
+    "menuName.required": "Tên menu là bắt buộc.",
+    "menuPrice.required": "Giá menu là bắt buộc.",
+    "category.required": "Danh mục đồ uống là bắt buộc.",
+    "drinkName.required": "Tên đồ uống là bắt buộc.",
+    "drinkPrice.required": "Giá đồ uống là bắt buộc.",
+    "restaurantId.required": "ID nhà hàng là bắt buộc."
+  },
+  "pagination": {
+    "page.number": "Số trang không hợp lệ.",
+    "limit.number": "Số lượng giới hạn không hợp lệ."
+  },
+  "reservationPayload": {
+    "restaurantId.required": "ID nhà hàng là bắt buộc.",
+    "companyId.required": "ID công ty là bắt buộc.",
+    "reservationDate.required": "Ngày đặt bàn là bắt buộc.",
+    "employeeName.required": "Tên người đặt là bắt buộc.",
+    "visitingDate.required": "Ngày đến là bắt buộc.",
+    "visitingTime.required": "Giờ đến là bắt buộc.",
+    "numberOfVisitors.required": "Số lượng khách là bắt buộc.",
+    "seatType.required": "Loại bàn là bắt buộc.",
+    "menu.required": "Menu đặt bàn là bắt buộc.",
+    "orderStatus.required": "Trạng thái đặt bàn là bắt buộc.",
+    "purpose.required": "Mục đích sử dụng là bắt buộc.",
+    "paymentMethod.required": "Phương thức thanh toán là bắt buộc.",
+    "purposeMeal.required": "Phương thức thanh toán là bắt buộc.",
+    "ownParticipants.required": "Người tham gia nội bộ là bắt buộc.",
+    "nameOtherCompany.required": "Tên công ty đối tác là bắt buộc.",
+    "otherParticipants.required": "Người tham gia bên ngoài là bắt buộc.",
+    "usageAmount.required": "Số tiền sử dụng là bắt buộc."
+  },
+  "updateProfile": {
+    "firstName.maxLength": "Tên phải có tối đa 10 ký tự.",
+    "lastName.maxLength": "Họ phải có tối đa 10 ký tự.",
+    "gender.number": "Giới tính phải là số.",
+    "dayOfBirth.date": "Ngày sinh phải là ngày tháng.",
+    "location.maxLength": "Địa điểm làm việc phải có tối đa 10 ký tự."
+  },
+  "createFavourite": {
+    "restaurantId.required": "ID nhà hàng là bắt buộc."
+  },
+  "searchRestaurant": {
+    "date.date": "Ngày đến không hợp lệ.",
+    "date.date.format": "Định dạng ngày đến phải là YYYY-MM-DD.",
+    "date.afterOrEqual": "Ngày phải là 'hôm nay' hoặc sau 'hôm nay'.",
+    "time.date": "Giờ đến không hợp lệ.",
+    "time.date.format": "Định dạng giờ đến phải là HH:mm.",
+    "numberOfPeople.number": "Số lượng người phải là số.",
+    "limit.number": "Giới hạn mỗi trang phải là số.",
+    "page.number": "Trang phải là số.",
+    "purpose.array": "Mục đích phải là mảng.",
+    "purpose.*.required": "Mục đích là bắt buộc.",
+    "area.array": "Khu vực phải là mảng.",
+    "area.*.required": "Khu vực là bắt buộc."
+  },
+  "searchVacantSeat": {
+    "restaurantId.required": "ID nhà hàng là bắt buộc.",
+    "date.date": "Ngày đến không hợp lệ.",
+    "date.date.format": "Định dạng ngày đến phải là YYYY-MM-DD.",
+    "date.afterOrEqual": "Ngày phải là 'hôm nay' hoặc sau 'hôm nay'.",
+    "time.date": "Giờ đến không hợp lệ.",
+    "time.date.format": "Định dạng giờ đến phải là HH:mm.",
+    "numberOfPeople.number": "Số lượng người phải là số."
+  },
+  "bookingTimeAvailable": {
+    "date.date": "Ngày đến không hợp lệ.",
+    "date.date.format": "Định dạng ngày đến phải là YYYY-MM-DD.",
+    "date.afterOrEqual": "Ngày phải là 'hôm nay' hoặc sau 'hôm nay'.",
+    "date.required": "Ngày đến không được để trống."
+  }
+}
